@@ -1,16 +1,119 @@
-# React + Vite
+# React Counter Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **React Counter Application** built using React functional components and the `useState` hook.
+This app allows users to increment and decrement a counter value with button clicks.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+* Display a counter value on the screen
+* Increment the counter
+* Decrement the counter
+* Instant UI updates when the state changes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 Concepts Covered
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React Functional Components
+* `useState` Hook
+* Event Handling (`onClick`)
+* Component Structure in React
+
+---
+
+## 📁 Project Structure
+
+```
+react-counter-app
+│
+├── public
+│
+├── src
+│   ├── assets
+│   ├── components
+│   │   └── Counter.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+├── eslint.config.js
+└── README.md
+```
+
+---
+
+## ⚙️ How It Works
+
+* The counter value is stored using the **`useState` hook**.
+* Clicking **Increment** increases the counter by `1`.
+* Clicking **Decrement** decreases the counter by `1`.
+* React automatically re-renders the UI whenever the state changes.
+
+---
+
+## 🛠️ Installation
+
+1. Clone the repository
+
+```
+git clone https://github.com/sharmaayush2045-ally/react-counter-app.git
+```
+
+2. Navigate to the project folder
+
+```
+cd react-counter-app
+```
+
+3. Install dependencies
+
+```
+npm install
+```
+
+4. Start the development server
+
+```
+npm run dev
+```
+
+---
+
+## 🌐 Live Demo
+
+Deployed using Vercel:
+
+https://react-counter-app-roan.vercel.app/
+
+---
+
+## 🔧 Possible Improvements
+
+* Add a **Reset Button**
+* Prevent counter from going below **0**
+* Improve UI styling
+* Add animations
+* Add keyboard controls
+
+---
+
+## 🛠 Technologies Used
+
+* React
+* Vite
+* JavaScript
+* CSS
+
+---
+
+## 👨‍💻 Author
+
+Ayush Sharma
